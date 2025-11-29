@@ -1,0 +1,31 @@
+{
+  "name": "TCA9548A I2C Multiplexer",
+  "author": "Your Name",
+  "version": "1.0.0",
+  "keywords": ["I2C", "multiplexer", "switch", "8-channel"],
+  "description": "8-Channel I2C Bus Multiplexer for controlling multiple I2C devices",
+  "net": [
+    { "name": "GND", "x": 0, "y": 14, "side": "left" },
+    { "name": "SDA", "x": 0, "y": 35, "side": "left" },
+    { "name": "SCL", "x": 0, "y": 49, "side": "left" },
+    { "name": "INT", "x": 0, "y": 63, "side": "left" },
+    { "name": "A0", "x": 0, "y": 77, "side": "left" },
+    { "name": "A1", "x": 0, "y": 91, "side": "left" },
+    { "name": "A2", "x": 0, "y": 105, "side": "left" },
+    { "name": "RESET", "x": 0, "y": 119, "side": "left" },
+    { "name": "VCC", "x": 0, "y": 133, "side": "left" },
+    
+    { "name": "CH0-SDA", "x": 160, "y": 14, "side": "right" },
+    { "name": "CH0-SCL", "x": 160, "y": 28, "side": "right" },
+    { "name": "CH1-SDA", "x": 160, "y": 42, "side": "right" },
+    { "name": "CH1-SCL", "x": 160, "y": 56, "side": "right" },
+    { "name": "CH2-SDA", "x": 160, "y": 70, "side": "right" },
+    { "name": "CH2-SCL", "x": 160, "y": 84, "side": "right" },
+    { "name": "CH3-SDA", "x": 160, "y": 98, "side": "right" },
+    { "name": "CH3-SCL", "x": 160, "y": 112, "side": "right" },
+    { "name": "CH4-SDA", "x": 160, "y": 126, "side": "right" },
+    { "name": "CH4-SCL", "x": 160, "y": 140, "side": "right" }
+  ],
+  "width": 160,
+  "height": 154
+}
