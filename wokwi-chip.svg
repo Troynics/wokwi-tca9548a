@@ -1,25 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 154">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 238">
   <!-- Chip body -->
-  <rect x="8" y="8" width="144" height="138" fill="#1a1a2e" stroke="#0f3460" stroke-width="2" rx="4"/>
-  
+  <rect x="8" y="8" width="144" height="222" fill="#1a1a2e" stroke="#0f3460" stroke-width="2" rx="4"/>
+
   <!-- Center notch (DIP indicator) -->
   <circle cx="80" cy="12" r="2" fill="#0f3460"/>
-  
+
   <!-- Chip label -->
-  <text x="80" y="70" font-size="18" font-weight="bold" fill="#00d4ff" text-anchor="middle">TCA9548A</text>
-  <text x="80" y="88" font-size="9" fill="#888888" text-anchor="middle">I2C Multiplexer</text>
-  
+  <text x="80" y="113" font-size="18" font-weight="bold" fill="#00d4ff" text-anchor="middle">TCA9548A</text>
+  <text x="80" y="131" font-size="9" fill="#888888" text-anchor="middle">I2C Multiplexer</text>
+
   <!-- Left side pin labels -->
   <text x="15" y="20" font-size="7" fill="#aaaaaa">GND</text>
-  <text x="15" y="40" font-size="7" fill="#aaaaaa">SDA</text>
-  <text x="15" y="54" font-size="7" fill="#aaaaaa">SCL</text>
-  <text x="15" y="68" font-size="7" fill="#aaaaaa">INT</text>
-  <text x="15" y="82" font-size="7" fill="#aaaaaa">A0</text>
-  <text x="15" y="96" font-size="7" fill="#aaaaaa">A1</text>
-  <text x="15" y="110" font-size="7" fill="#aaaaaa">A2</text>
-  <text x="15" y="124" font-size="7" fill="#aaaaaa">RST</text>
-  <text x="15" y="138" font-size="7" fill="#aaaaaa">VCC</text>
-  
+  <text x="15" y="34" font-size="7" fill="#aaaaaa">SDA</text>
+  <text x="15" y="48" font-size="7" fill="#aaaaaa">SCL</text>
+  <text x="15" y="62" font-size="7" fill="#aaaaaa">INT</text>
+  <text x="15" y="76" font-size="7" fill="#aaaaaa">A0</text>
+  <text x="15" y="90" font-size="7" fill="#aaaaaa">A1</text>
+  <text x="15" y="104" font-size="7" fill="#aaaaaa">A2</text>
+  <text x="15" y="118" font-size="7" fill="#aaaaaa">RST</text>
+  <text x="15" y="132" font-size="7" fill="#aaaaaa">VCC</text>
+
   <!-- Right side pin labels -->
   <text x="130" y="20" font-size="7" fill="#aaaaaa" text-anchor="end">CH0-SDA</text>
   <text x="130" y="34" font-size="7" fill="#aaaaaa" text-anchor="end">CH0-SCL</text>
@@ -31,7 +31,13 @@
   <text x="130" y="118" font-size="7" fill="#aaaaaa" text-anchor="end">CH3-SCL</text>
   <text x="130" y="132" font-size="7" fill="#aaaaaa" text-anchor="end">CH4-SDA</text>
   <text x="130" y="146" font-size="7" fill="#aaaaaa" text-anchor="end">CH4-SCL</text>
-  
+  <text x="130" y="160" font-size="7" fill="#aaaaaa" text-anchor="end">CH5-SDA</text>
+  <text x="130" y="174" font-size="7" fill="#aaaaaa" text-anchor="end">CH5-SCL</text>
+  <text x="130" y="188" font-size="7" fill="#aaaaaa" text-anchor="end">CH6-SDA</text>
+  <text x="130" y="202" font-size="7" fill="#aaaaaa" text-anchor="end">CH6-SCL</text>
+  <text x="130" y="216" font-size="7" fill="#aaaaaa" text-anchor="end">CH7-SDA</text>
+  <text x="130" y="230" font-size="7" fill="#aaaaaa" text-anchor="end">CH7-SCL</text>
+
   <!-- Decorative lines -->
-  <line x1="20" y1="105" x2="140" y2="105" stroke="#0f3460" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <line x1="20" y1="210" x2="140" y2="210" stroke="#0f3460" stroke-width="0.5" stroke-dasharray="2,2"/>
 </svg>
