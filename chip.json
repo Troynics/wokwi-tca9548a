@@ -24,8 +24,14 @@
     { "name": "CH3-SDA", "x": 160, "y": 98, "side": "right" },
     { "name": "CH3-SCL", "x": 160, "y": 112, "side": "right" },
     { "name": "CH4-SDA", "x": 160, "y": 126, "side": "right" },
-    { "name": "CH4-SCL", "x": 160, "y": 140, "side": "right" }
+    { "name": "CH4-SCL", "x": 160, "y": 140, "side": "right" },
+    { "name": "CH5-SDA", "x": 160, "y": 154, "side": "right" },
+    { "name": "CH5-SCL", "x": 160, "y": 168, "side": "right" },
+    { "name": "CH6-SDA", "x": 160, "y": 182, "side": "right" },
+    { "name": "CH6-SCL", "x": 160, "y": 196, "side": "right" },
+    { "name": "CH7-SDA", "x": 160, "y": 210, "side": "right" },
+    { "name": "CH7-SCL", "x": 160, "y": 224, "side": "right" }
   ],
   "width": 160,
-  "height": 154
+  "height": 238
 }
